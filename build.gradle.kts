@@ -24,3 +24,9 @@ dependencies {
 tasks.test {
     useJUnitPlatform()
 }
+
+pitest {
+    junit5PluginVersion.set("1.2.1")
+    targetClasses.set(setOf("service.*"))
+    targetTests.set(setOf("service.*"))
+}
